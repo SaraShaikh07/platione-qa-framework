@@ -1,6 +1,6 @@
-# Platione QA Automation Framework
+Platione QA Automation Framework
 
-## Overview
+Overview
 
 This project is my approach to designing an initial QA Automation Framework for the Platione Sales Assist platform.
 
@@ -13,9 +13,9 @@ The framework is built using:
 - Faker.js
 - Dotenv
 
----
 
-## Design Decisions
+
+Design Decisions
 
 Since this is an initial framework design assignment, I focused on creating a clean and maintainable structure rather than implementing a large number of tests.
 
@@ -30,11 +30,11 @@ My approach was to separate responsibilities into different layers:
 
 This makes the framework easier to understand, maintain, and extend as the number of tests increases.
 
----
 
-## Folder Structure
 
-```text
+Folder Structure
+
+text
 PLATIONE-QA-FRAMEWORK
 │
 ├── .github
@@ -50,9 +50,9 @@ PLATIONE-QA-FRAMEWORK
 ├── playwright.config.ts
 ├── package.json
 └── README.md
-```
 
-### api
+
+api
 
 This folder contains reusable API automation components.
 
@@ -65,7 +65,7 @@ I separated API functionality into:
 
 This helps avoid duplication and keeps API-related logic organized.
 
-### pages
+ pages
 
 This folder contains Page Objects used for UI automation.
 
@@ -78,7 +78,7 @@ Examples:
 
 Each page represents a screen in the application.
 
-### components
+components
 
 This folder contains reusable UI components.
 
@@ -90,19 +90,19 @@ Examples:
 
 The purpose is to avoid repeating common UI logic across multiple pages.
 
-### test-data
+test-data
 
 This folder contains test data factories and business scenarios.
 
-### seeders
+seeders
 
 This folder contains API seeders and database seeders used to prepare data before test execution.
 
-### tests
+tests
 
 This folder contains API and UI test examples.
 
-### utils
+utils
 
 This folder contains reusable helper classes such as:
 
@@ -112,13 +112,13 @@ This folder contains reusable helper classes such as:
 - Logger
 - Environment utility
 
----
 
-## Test Data Management
+
+Test Data Management
 
 One of the main goals of this framework was to create reusable test data.
 
-### Factories
+ Factories
 
 I created factories for generating common business entities such as:
 
@@ -129,7 +129,7 @@ I created factories for generating common business entities such as:
 
 Factories make it easy to generate realistic test data while still allowing customization when required.
 
-### Scenarios
+Scenarios
 
 I also created scenario builders for business-specific situations such as:
 
@@ -139,9 +139,9 @@ I also created scenario builders for business-specific situations such as:
 
 These scenarios represent realistic use cases that may be used during testing.
 
----
 
-## API Seeder Design
+
+API Seeder Design
 
 I created a separate API seeder layer to demonstrate how test data could be created through application APIs.
 
@@ -160,9 +160,9 @@ Benefits:
 - Consistent test data
 - Reduced manual preparation
 
----
 
-## Database Seeder Design
+
+Database Seeder Design
 
 I also created a database seeder layer to demonstrate how test data could be inserted directly into the database.
 
@@ -175,13 +175,13 @@ This approach can be useful when large amounts of test data need to be prepared 
 
 For this assignment, the implementation is intentionally simple because the actual database schema was not provided.
 
----
 
-## API Automation Framework
+
+API Automation Framework
 
 The API automation layer was designed to be reusable and easy to maintain.
 
-### API Clients
+API Clients
 
 API Clients are responsible for communicating with application APIs.
 
@@ -190,25 +190,25 @@ Examples:
 - BaseApiClient
 - ContactClient
 
-### Request Builders
+ Request Builders
 
 Request Builders help create reusable request payloads and keep test code cleaner.
 
-### Assertions
+Assertions
 
 Assertions provide reusable API validation methods.
 
-### Validators
+Validators
 
 Validators are used to verify API response structures and data.
 
----
 
-## UI Automation Framework
+
+ UI Automation Framework
 
 For UI automation, I followed the Page Object Model (POM) approach.
 
-### Page Objects
+ Page Objects
 
 Each page object represents a screen in the application.
 
@@ -219,7 +219,7 @@ Examples:
 - ContactsPage
 - ActionsPage
 
-### Component Objects
+ Component Objects
 
 Component objects represent reusable UI sections.
 
@@ -231,35 +231,35 @@ Examples:
 
 This approach helps reduce duplication and improves maintainability.
 
----
 
-## Utility Layer
+
+ Utility Layer
 
 I created a utility layer for commonly used functionality.
 
-### Authentication Helper
+ Authentication Helper
 
 Handles login-related operations.
 
-### Database Utility
+ Database Utility
 
 Provides database support methods.
 
-### Screenshot Helper
+ Screenshot Helper
 
 Handles screenshot capture functionality.
 
-### Logger
+ Logger
 
 Provides centralized logging.
 
-### Environment Utility
+ Environment Utility
 
 Provides access to environment-specific configurations.
 
----
 
-## Environment Management
+
+Environment Management
 
 To support different environments, I added separate configuration files:
 
@@ -271,15 +271,15 @@ The idea is that the same tests can run against different environments without c
 
 This approach improves flexibility and supports real-world deployment workflows.
 
----
 
-## Scaling Strategy
 
-### If the project has 3 tests
+ Scaling Strategy
+
+ If the project has 3 tests
 
 A simple structure with reusable utilities is sufficient.
 
-### If the project grows to 50 tests
+If the project grows to 50 tests
 
 I would continue reusing:
 
@@ -290,7 +290,7 @@ I would continue reusing:
 
 This would help reduce duplication and improve maintainability.
 
-### If the project grows to 500 tests
+If the project grows to 500 tests
 
 I would introduce:
 
@@ -303,9 +303,9 @@ I would introduce:
 
 This would help support larger teams and faster execution times.
 
----
 
-## CI/CD Strategy
+
+CI/CD Strategy
 
 The project includes GitHub Actions support.
 
@@ -319,9 +319,9 @@ The workflow can:
 
 This helps ensure automated validation of the framework.
 
----
 
-## Assumptions
+
+Assumptions
 
 The actual Platione APIs, database schema, and application screens were not available for this assignment.
 
@@ -329,9 +329,8 @@ Because of this, mock implementations were used where necessary to demonstrate t
 
 The focus of this submission is framework architecture, maintainability, and scalability rather than complete test implementation.
 
----
 
-## Future Improvements
+Future Improvements
 
 If this framework were used in a real project, I would consider adding:
 
@@ -342,9 +341,9 @@ If this framework were used in a real project, I would consider adding:
 - Performance Smoke Tests
 - Test Execution Dashboard
 
----
 
-## Conclusion
+
+Conclusion
 
 The goal of this framework is to provide a simple but scalable starting point for QA automation within Platione Sales Assist.
 
